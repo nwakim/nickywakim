@@ -404,6 +404,29 @@ input,
   background-color: #3070BF;
 }
 
+// purple link BSTA 504
+.link-purple {
+  margin-left: 0em;
+  padding-left:  5px;
+  padding-top:  5px;
+  padding-right:  5px;
+  color: $white !important;
+  background-color: #9c7bac;
+  font-size: 1em;
+  border-radius: 10px;
+  text-align: center;
+}
+.link-purple a {
+  color: $white !important;
+  text-decoration: none !important;
+}
+.link-purple a:hover {
+  color: $white !important;
+}
+.link-purple:has(a:hover) {
+  background-color: mix(black, #9c7bac, 25%);
+}
+
 // link bstra 513
 .link-orange {
   margin-left: 0em;
@@ -566,7 +589,8 @@ $teaching-bubble-colors: (
   "link-orange": #EF883B,
   "link-green":  #2D6850,
   "link-green2": #5AAA8D,
-  "link-pink":   #EF85B3
+  "link-pink":   #EF85B3,
+  "link-purple": #9c7bac
 );
 @each $cls, $c in $teaching-bubble-colors {
   .teaching-quarters .#{$cls}.teaching-quarter {
