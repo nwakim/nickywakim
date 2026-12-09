@@ -1,0 +1,25 @@
+---
+title: "Introduction to Health Data Science"
+description: "This course introduces the ideas, practices, and applications of health data science in public health and the biomedical sciences."
+date-meta: "2027-03-01"
+title-block-style: none
+format:
+  html:
+    link-external-newwindow: true
+quarter-style: link-blue
+quarters:
+  - label: "Spring 2027"
+    url: "https://nwakim.github.io/BSTA_504_27S/"
+long-description: |
+  This course introduces the ideas, practices, and applications of health data science in public health and the biomedical sciences. It focuses on the programming and workflow skills that health data work depends on: the command line, version control, reproducible environments, relational databases and SQL, and Python. You'll practice each skill on real and realistic health data, and use AI coding tools responsibly along the way.
+---
+
+::: columns
+::: {.column width="25%"}
+::: link-blue
+[Spring 2027](https://nwakim.github.io/BSTA_504_27S/)
+:::
+:::
+:::
+
+This course introduces the ideas, practices, and applications of health data science in public health and the biomedical sciences. It focuses on the programming and workflow skills that health data work depends on: the command line, version control, reproducible environments, relational databases and SQL, and Python. You'll practice each skill on real and realistic health data, and use AI coding tools responsibly along the way.
