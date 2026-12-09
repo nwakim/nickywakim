@@ -1,7 +1,7 @@
 ---
 title: "Linear Models"
 description: "This course covers linear models and regression analysis, focusing on building theoretical understanding and practical application in R."
-date-meta: "2026-01-01"
+date-meta: "2027-01-01"
 title-block-style: none
 image: "/images/bsta_512_hex.png"
 format:
@@ -9,6 +9,8 @@ format:
     link-external-newwindow: true
 quarter-style: link-green2
 quarters:
+  - label: "Winter 2027"
+    url: "https://nwakim.github.io/BSTA_512_27W/"
   - label: "Winter 2026"
     url: "https://nwakim.github.io/BSTA_512_26W/"
   - label: "Winter 2025"
@@ -30,6 +32,13 @@ long-description: |
 ::: {.column width="65%"}
 
 ::: columns
+::: {.column width="24%"}
+::: link-green2
+[Winter 2027](https://nwakim.github.io/BSTA_512_27W/)
+:::
+:::
+::: {.column width="1%"}
+:::
 ::: {.column width="24%"}
 ::: link-green2
 [Winter 2026](https://nwakim.github.io/BSTA_512_26W/)
