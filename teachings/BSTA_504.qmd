@@ -6,7 +6,7 @@ title-block-style: none
 format:
   html:
     link-external-newwindow: true
-quarter-style: link-blue
+quarter-style: link-purple
 quarters:
   - label: "Spring 2027"
     url: "https://nwakim.github.io/BSTA_504_27S/"
@@ -16,7 +16,7 @@ long-description: |
 
 ::: columns
 ::: {.column width="25%"}
-::: link-blue
+::: link-purple
 [Spring 2027](https://nwakim.github.io/BSTA_504_27S/)
 :::
 :::
